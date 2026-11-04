@@ -53,9 +53,9 @@ export const home: HomeTranslations = {
     "O grande atrativo desses operadores turísticos nos ajudou a alcançar o alto nível de serviço que oferecemos atualmente. Entre nossos produtos está o “Peru Boutique”, que destaca hospedagens em propriedades Relais & Châteaux, e “Gastronomia de Luxo”, com restaurantes premiados pelo San Pellegrino. Também não podemos esquecer os “Cruzeiros de Luxo pelo Amazonas” e as aventuras na floresta tropical da premiada Inkaterra Reserva Amazónica. Entre os produtos de destaque está o pacote “Duas Maravilhas, Um País”, que inclui uma estadia no Vale Sagrado para melhor aclimatação antes de Machu Picchu e duas noites em Machu Picchu, em vez da habitual noite única, além dos “Caminhos Incas Alternativos”, de hospedagem em hospedagem até Machu Picchu a pé ou a cavalo. Seja nos Andes, nos vales ou nas praias do norte, temos 50 anos de experiência oferecendo uma alternativa de luxo no Peru. Esperamos ter a oportunidade de atendê-lo. A gerência da Fiesta Tours Perú, operadora de turismo receptivo e DMC desde 1976.",
 
 
-  logo : "https://res.cloudinary.com/dlgeap8h0/image/upload/v1780341323/50-esp_jlhihh.png",
+  logo : "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1791990463/FIRMA-2026-FTI_mdpiid.jpg",
   preTitle: "50 ANOS DE EXPERIÊNCIA",
-  title: "50 ANOS CONECTANDO O MUNDO AO PERU",
+  title: "<em style='font-size: 50px; font-style: normal;font-weight: 100;'>50</em> ANOS CONECTANDO O MUNDO AO PERU",
   title2: "Criamos experiências que permanecem.",
   description: "Desde 1976, na Fiesta Tours Peru, compartilhamos nossa paixão pelo Peru com o mundo. Ao longo de cinco décadas, transformamos nosso conhecimento do destino, nossa experiência operacional e nossa paixão pelo atendimento em experiências de viagem criadas para inspirar e conectar culturas.",
   description2: "Como Destination Management Company (DMC), trabalhamos em parceria com agências de turismo atacadistas e profissionais do turismo internacional, oferecendo roteiros personalizados, experiências culturais, aventuras, experiências em meio à natureza e propostas de luxo nos principais destinos do Peru.",
@@ -115,27 +115,44 @@ export const home: HomeTranslations = {
   quoteButton: "Solicitar orçamento personalizado",
   imagePeruAlt: "Paisagem peruana",
 
-  testimonialTexts: {
-    testimonial_john_tavera:
-      "Este ano, enquanto a Marnella Tours celebra seu 35º aniversário oferecendo viagens personalizadas à América do Sul, reconhecemos um dos nossos parceiros mais valiosos...",
-    testimonial_ray_heckmann:
-      "Uma breve nota para agradecer novamente por sua excelente assistência com nossos clientes visitando Peru e Bolívia...",
-    testimonial_anshuman_khanna:
-      "Nossos passageiros que retornaram elogiaram muito os serviços prestados pela Fiesta Tours como parceira da SITA no Peru...",
-    testimonial_barnardo_carrillo:
-      "Queremos agradecer pelo grande profissionalismo e apoio inestimável no tratamento do delicado caso do Sr. Braunstein...",
-    testimonial_konstantinos_bastas:
-      "Tivemos uma viagem incrível; obrigado! Tudo ocorreu perfeitamente...",
-    testimonial_karen_esposito:
-      "A Fiesta Tours oferece um produto incrível com muitos detalhes personalizados únicos...",
-    testimonial_tordes_schaefer:
-      "Olá!! Acabei de voltar ontem do Peru e queria dizer o quanto foi incrível!...",
-    testimonial_angela_battista:
-      "Consideramos a Fiesta Tours International um parceiro muito importante para nós...",
-    testimonial_denise_may:
-      "Vocês são realmente maravilhosos e o único país onde sempre podemos contar com respostas rápidas e excelente serviço."
+  // testimonialTexts: {
+  //   testimonial_john_tavera:
+  //     "Este ano, enquanto a Marnella Tours celebra seu 35º aniversário oferecendo viagens personalizadas à América do Sul, reconhecemos um dos nossos parceiros mais valiosos...",
+  //   testimonial_ray_heckmann:
+  //     "Uma breve nota para agradecer novamente por sua excelente assistência com nossos clientes visitando Peru e Bolívia...",
+  //   testimonial_anshuman_khanna:
+  //     "Nossos passageiros que retornaram elogiaram muito os serviços prestados pela Fiesta Tours como parceira da SITA no Peru...",
+  //   testimonial_barnardo_carrillo:
+  //     "Queremos agradecer pelo grande profissionalismo e apoio inestimável no tratamento do delicado caso do Sr. Braunstein...",
+  //   testimonial_konstantinos_bastas:
+  //     "Tivemos uma viagem incrível; obrigado! Tudo ocorreu perfeitamente...",
+  //   testimonial_karen_esposito:
+  //     "A Fiesta Tours oferece um produto incrível com muitos detalhes personalizados únicos...",
+  //   testimonial_tordes_schaefer:
+  //     "Olá!! Acabei de voltar ontem do Peru e queria dizer o quanto foi incrível!...",
+  //   testimonial_angela_battista:
+  //     "Consideramos a Fiesta Tours International um parceiro muito importante para nós...",
+  //   testimonial_denise_may:
+  //     "Vocês são realmente maravilhosos e o único país onde sempre podemos contar com respostas rápidas e excelente serviço."
+  // },
+
+
+
+
+   testimonialTexts: {
+    "testimonial_john_tavera": "Este ano, enquanto a Marnella Tours celebra seu 35º aniversário oferecendo viagens personalizadas pela América do Sul, não poderíamos deixar de reconhecer um de nossos parceiros mais valiosos. Como uma de nossas parcerias mais duradouras, com mais de 30 anos de história, a Fiesta Tours, sem dúvida, desempenhou um papel fundamental em nosso sucesso e longevidade...",
+    "testimonial_ray_heckmann": "Apenas uma breve mensagem para agradecer mais uma vez pelo excelente apoio prestado aos nossos clientes durante sua visita ao Peru e à Bolívia...",
+    "testimonial_anshuman_khanna": "Nossos passageiros que retornaram têm feito muitos elogios aos serviços prestados pela Fiesta Tours como parceira da SITA no Peru...",
+    "testimonial_barnardo_carrillo": "Gostaríamos de agradecer pelo grande profissionalismo e pelo apoio inestimável que você ofereceu ao lidar com a delicada situação do Sr. Braunstein...",
+    "testimonial_konstantinos_bastas": "Tivemos uma viagem maravilhosa; muito obrigado! Tudo correu perfeitamente...",
+    "testimonial_karen_esposito": "A Fiesta Tours oferece um serviço excepcional, com muitos detalhes únicos e personalizados...",
+    "testimonial_tordes_schaefer": "Olá!! Acabei de voltar do Peru ontem e queria contar como a viagem foi incrível!...",
+    "testimonial_angela_battista": "Consideramos a Fiesta Tours International uma parceira muito importante para nós...",
+    "testimonial_denise_may": "Vocês são realmente maravilhosos e o único país com o qual podemos sempre contar para obter respostas rápidas e um serviço de excelência.",
+    "testimonial_fairways": "Tudo foi excelentemente organizado, e os representantes locais foram muito educados, prestativos e profissionais."
   },
 
+  
   roleTranslations: {
     role_president_owner: "Presidente & Proprietário",
     role_president: "Presidente",

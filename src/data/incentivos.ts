@@ -28,7 +28,7 @@ export const incentivosFeatures: IncentivoFeature[] = [
 export const incentivosExperiences = [
   {
     id: 1,
-    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/v1789593744/iStock-1091870010_vszoap.jpg",
+    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1789593744/iStock-1091870010_vszoap.jpg",
     tagKey: "tag_adventure",
     titleKey: "experience_lima_title",
     descKey: "experience_lima_desc",
@@ -36,7 +36,7 @@ export const incentivosExperiences = [
   },
   {
     id: 2,
-    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/v1789594243/35012987295_9b5523806a_o_cjtoks.jpg",
+    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1789594243/35012987295_9b5523806a_o_cjtoks.jpg",
     tagKey: "tag_adventure",
     titleKey: "experience_cusco_title",
     descKey: "experience_cusco_desc",
@@ -44,7 +44,7 @@ export const incentivosExperiences = [
   },
   {
     id: 3,
-    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/v1789594404/014428_hj8vbm.jpg",
+    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1789594404/014428_hj8vbm.jpg",
     tagKey: "tag_adventure",
     titleKey: "experience_valle_title",
     descKey: "experience_valle_desc",
@@ -60,7 +60,7 @@ export const incentivosExperiences = [
   },
   {
     id: 5,
-    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/v1772813539/Titicaca-Lake6_11zon_kdc3up.webp",
+    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1772813539/Titicaca-Lake6_11zon_kdc3up.webp",
     tagKey: "tag_adventure",
     titleKey: "experience_puno_title",
     descKey: "experience_puno_desc",
@@ -68,7 +68,7 @@ export const incentivosExperiences = [
   },
   {
     id: 6,
-    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/v1772813378/Arequipa-5_11zon_gjmvmc.webp",
+    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1772813378/Arequipa-5_11zon_gjmvmc.webp",
     tagKey: "tag_adventure",
     titleKey: "experience_arequipa_title",
     descKey: "experience_arequipa_desc",
@@ -76,7 +76,7 @@ export const incentivosExperiences = [
   },
   {
     id: 7,
-    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/v1790283365/iStock-2210630679_meaglj.jpg",
+    img: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_auto,q_auto/v1790283365/iStock-2210630679_meaglj.jpg",
     tagKey: "tag_adventure",
     titleKey: "experience_ica_title",
     descKey: "experience_ica_desc",

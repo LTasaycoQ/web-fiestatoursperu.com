@@ -43,7 +43,7 @@ export const home: HomeTranslations = {
 
   logo : "https://res.cloudinary.com/dlgeap8h0/image/upload/v1780341323/50-esp_jlhihh.png",
   preTitle: "50 AÑOS DE EXPERIENCIA",
-  title: "50 AÑOS CONECTANDO AL MUNDO CON EL PERÚ",
+  title: "<em style='font-size: 50px; font-style: normal;font-weight: 100;'>50</em> AÑOS CONECTANDO AL MUNDO CON EL PERÚ",
   title2: "Creamos experiencias que perduran.",
   description: "Desde 1976, en Fiesta Tours Peru compartimos nuestra pasión por el Perú con el mundo. Durante cinco décadas, hemos convertido nuestro conocimiento del destino, nuestra experiencia operativa y nuestra pasión por el servicio en experiencias de viaje diseñadas para inspirar y conectar culturas.",
   description2: "Como Destination Management Company (DMC), trabajamos junto a agencias mayoristas y profesionales del turismo internacional, ofreciendo itinerarios a medida, experiencias culturales, aventuras, naturaleza y propuestas de lujo en los principales destinos del Perú.",
@@ -103,18 +103,18 @@ export const home: HomeTranslations = {
   imagePeruAlt: "Paisaje peruano",
   
   testimonialTexts: {
-    "testimonial_john_tavera": "This year as Marnella Tours celebrates its 35th Anniversary of offering tailor-made travel to South America We can't help but recognize on of most valued partners. And as one our longest running partnership, over 30 years, Fiesta Tours has undoubtedly played an extensive role in our success and longevity...",
-    "testimonial_ray_heckmann": "Just a brief note to thank you once more for your terrific assistance with our clients visiting Peru and Bolivia...",
-    "testimonial_anshuman_khanna": "Our returning passengers have been raving about the services rendered by Fiesta Tours as SITA's partner in Peru...",
-    "testimonial_barnardo_carrillo": "We want to thank you for the great professionalism and invaluable support you provided in handling the delicate matter of Mr. Braunstein...",
-    "testimonial_konstantinos_bastas": "We had an amazing trip; thank you! everything ran so smoothly...",
-    "testimonial_karen_esposito": "Fiesta Tours provides an amazing product with many unique, personalized touches...",
-    "testimonial_tordes_schaefer": "Hi there!! Just got back yesterday from Peru and I wanted to tell you how amazing it was!...",
-    "testimonial_angela_battista": "We consider Fiesta Tours International to be a very important partner for us...",
-    "testimonial_denise_may": "You guys are really wonderful and the only country we can always rely on getting fast response and excellent service."
+    "testimonial_john_tavera": "Este año, mientras Marnella Tours celebra su 35.º aniversario ofreciendo viajes personalizados por Sudamérica, no podemos dejar de reconocer a uno de nuestros socios más valiosos. Como una de nuestras alianzas más duraderas, con más de 30 años de trayectoria, Fiesta Tours ha desempeñado, sin duda, un papel fundamental en nuestro éxito y crecimiento a lo largo de los años.",
+    "testimonial_ray_heckmann": "Solo unas breves palabras para agradecerte una vez más por tu excelente apoyo a nuestros clientes durante su visita a Perú y Bolivia...",
+    "testimonial_anshuman_khanna": "Nuestros pasajeros que han regresado han expresado excelentes comentarios sobre los servicios brindados por Fiesta Tours como socio de SITA en Perú...",
+    "testimonial_barnardo_carrillo": "Queremos agradecerte por el gran profesionalismo y el valioso apoyo que brindaste al gestionar el delicado caso del Sr. Braunstein...",
+    "testimonial_konstantinos_bastas": "Tuvimos un viaje maravilloso; ¡muchas gracias! Todo salió de manera impecable...",
+    "testimonial_karen_esposito": "Fiesta Tours ofrece un servicio excepcional, con muchos detalles únicos y personalizados...",
+    "testimonial_tordes_schaefer": "¡¡Hola!! Acabo de regresar ayer de Perú y quería contarte lo increíble que fue el viaje...",
+    "testimonial_angela_battista": "Consideramos a Fiesta Tours International un socio muy importante para nosotros...",
+    "testimonial_denise_may": "Ustedes son realmente maravillosos y el único país en el que siempre podemos confiar para recibir respuestas rápidas y un servicio excelente.",
+    "testimonial_fairways": "Todo estuvo excelentemente organizado y sus representantes locales fueron muy amables, atentos y profesionales."
   },
 
-  // ✅ TRADUCCIONES DE CARGOS
   roleTranslations: {
     "role_president_owner": "Presidente y Propietario",
     "role_president": "Presidente",

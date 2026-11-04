@@ -1134,7 +1134,11 @@
   }
 
   .about-title {
-    font-size: 34px;
+    font-size: 34px !important;
+
+    em {
+      font-size: 44px !important;
+    }
   }
 
   .author-info h4 {

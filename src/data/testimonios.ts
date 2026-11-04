@@ -82,5 +82,17 @@ export const testimoniosData: Testimonio[] = [
     company: "MARNELLA TOURS",
     textKey: "testimonial_denise_may",
     rating: 5
+  },
+   {
+    id: "fairways",
+    author: "Fairways",
+    role: "MARNELLA TOURS",
+    roleKey: "role_marnella",
+    company: "MARNELLA TOURS",
+    textKey: "testimonial_fairways",
+    rating: 5
   }
+
+
+
 ];

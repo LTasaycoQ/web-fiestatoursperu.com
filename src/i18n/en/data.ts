@@ -43,7 +43,7 @@ export const home: HomeTranslations = {
 
   logo : "https://res.cloudinary.com/dlgeap8h0/image/upload/v1780341323/50-eng_i1cf4k.png",
   preTitle: "50 YEARS OF EXPERIENCE",
-  title: "50 YEARS CONNECTING THE WORLD WITH PERU",
+  title: "<em style='font-size: 50px; font-style: normal;font-weight: 100;'>50</em> YEARS CONNECTING THE WORLD WITH PERU",
   title2: "We create experiences that last.",
   description: "Since 1976, at Fiesta Tours Peru, we have shared our passion for Peru with the world. For five decades, we have transformed our destination knowledge, operational expertise, and passion for service into travel experiences designed to inspire and connect cultures.",
 
@@ -104,7 +104,6 @@ export const home: HomeTranslations = {
   quoteButton: "Request a personalized quote",
   imagePeruAlt: "Peruvian landscape",
   
-  // ✅ TESTIMONIAL TRANSLATIONS
   testimonialTexts: {
     "testimonial_john_tavera": "This year as Marnella Tours celebrates its 35th Anniversary of offering tailor-made travel to South America We can't help but recognize one of our most valued partners. And as one our longest running partnership, over 30 years, Fiesta Tours has undoubtedly played an extensive role in our success and longevity...",
     "testimonial_ray_heckmann": "Just a brief note to thank you once more for your terrific assistance with our clients visiting Peru and Bolivia...",
@@ -114,7 +113,8 @@ export const home: HomeTranslations = {
     "testimonial_karen_esposito": "Fiesta Tours provides an amazing product with many unique, personalized touches...",
     "testimonial_tordes_schaefer": "Hi there!! Just got back yesterday from Peru and I wanted to tell you how amazing it was!...",
     "testimonial_angela_battista": "We consider Fiesta Tours International to be a very important partner for us...",
-    "testimonial_denise_may": "You guys are really wonderful and the only country we can always rely on getting fast response and excellent service."
+    "testimonial_denise_may": "You guys are really wonderful and the only country we can always rely on getting fast response and excellent service.",
+    "testimonial_fairways": "Everything was excellently organized, and your local representatives were very polite, helpful, and professional."
   },
 
   // ✅ ROLE TRANSLATIONS
