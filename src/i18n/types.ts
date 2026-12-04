@@ -88,6 +88,7 @@ export interface HomeTranslations {
   aboutBtn?: string;
   toursBtn?: string;
   historyLink?: string;
+  contactLink?: string;
   workflowEyebrow?: string;
   workflowTitle?: string;
   workflowTitleEmphasis?: string;

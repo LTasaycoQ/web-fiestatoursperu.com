@@ -149,8 +149,7 @@ export const home: HomeTranslations = {
     "testimonial_tordes_schaefer": "Olá!! Acabei de voltar do Peru ontem e queria contar como a viagem foi incrível!...",
     "testimonial_angela_battista": "Consideramos a Fiesta Tours International uma parceira muito importante para nós...",
     "testimonial_denise_may": "Vocês são realmente maravilhosos e o único país com o qual podemos sempre contar para obter respostas rápidas e um serviço de excelência.",
-    "testimonial_fairways": "Tudo foi excelentemente organizado, e os representantes locais foram muito educados, prestativos e profissionais."
-  },
+   },
 
   
   roleTranslations: {

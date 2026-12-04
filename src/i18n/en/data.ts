@@ -456,7 +456,7 @@ export const recorridos: RecorridosTranslations = {
   heroTitle: "Itineraries designed\nfor the discerning traveler",
   heroSubtitle: "Every itinerary is unique, every experience unrepeatable",
   listHeroEyebrow: "An exclusive collection · 50+ years of excellence",
-  listHeroTitle: "Experiences that\nstand the test of time",
+  listHeroTitle: "Experiences That\nStand the Test of Time",
   listHeroSubtitle: "Discover an exclusive collection of journeys designed with half a century of expertise, creating unforgettable moments in every corner of Peru.",
   exploreTours: "Explore tours",
   talkToExpert: "Talk to an expert",
