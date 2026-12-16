@@ -1,0 +1,1357 @@
+---
+// src/components/pages/ImportantInfoPage.astro
+import BaseLayout from "@layouts/BaseLayout.astro";
+import type { Locale } from "@i18n/index";
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+
+const copy = {
+  es: {
+    metaTitle: "Información importante para su viaje | Peru Luxury Journeys",
+    metaDescription: "Lea estas disposiciones para preparar su itinerario de viaje a Machu Picchu.",
+    eyebrow: "Información importante",
+    title: "Información Util",
+
+    trainTitle: "Bienvenida",
+    trainIntro: "Le damos la bienvenida a este país de varias dimensiones y excitantes aventuras. Un viaje al pasado mientras visita los centros de cultura de la civilización precolombinas. Disfruta de la Lima moderna, y maravíllate con los misterios de la futurística Nazca. Y por supuesto, siempre está la diversión de regatear o comercializar con los nativos por los suéter de lana de alpaca o por una exótica cerbatana. Para hacer su viaje más agradable, le ofrecemos la siguiente información.",
+    
+    
+    requirementsTitle: "Feriados en Perú",
+    checklist: [
+      "Enero 1 Año Nuevo",
+      "Viernes Santo",
+      "Mayo 1 Día del Trabajador",
+      "Junio 29 San Pedro y San Pablo",
+      "Julio 28 y 29 Día de la Independencia",
+      "Agosto 30 Santa Rosa de Lima",
+      "Octubre 8 Combate de Angamos",
+      "Noviembre 1 Día de Todos los Santos",
+      "Diciembre 8 Inmaculada Concepción",
+      "Diciembre 25 Navidad",
+    ],
+
+    feriadoCusco: "Cusco",
+    cusco_feriados: [
+      "Catedral de Cusco: Domingos",
+    ],
+
+    documentation: "Documentación",
+    documentation_text: "En necesario un pasaporte válido para entrar al Perú. Ciudadanos estadounidenses no necesitan Visa. Otros deberán contactar al Consulado para pedir los requerimientos de entrada. Los viajeros además deben tener una prueba de regreso o viaje futuro.",
+   
+    ObjectTitle: "Objetos de Valor",
+    ObjectTitle_text: "Le sugerimos que mientras esté de paseo o realizando compras deje su pasaporte y la mayor parte del dinero en el hotel, únicamente lleve el efectivo que quiera gastar o cambiar un momento en particular. También es útil llevar una fotocopia de la primer hoja de su pasaporte ya que en algunos casos en necesario para cambiar cheques de viajero. Esta copia podrá también ser útil si su pasaporte es robado o se pierde.",
+
+    saludTitle: "Salud",
+    saludTitle_text: "NO es necesaria ninguna vacuna para entrar pero le recomendamos un doble chequeo médico antes de partir. Sin embargo, debido a las altas altitudes en algunas partes del Perú, los viajeros con problemas del corazón o presión alta deberán ser chequeados por sus doctores. Botellas de agua son necesarias en todos los lugares. ",
+  
+
+    
+    monedaTitle: "Moneda corriente y Cambio de Divisas",
+    monedaText: "El dinero del Perú es el NUEVO SOL. Los billetes son de 10, 20, 50, 100 y 200 Nuevos Soles. Las monedas son de 5, 10, 20 y 50 centavos de un Nuevo Sol. También hay monedas de 1, 2 y 5 Nuevos Soles.<br /><br />Los dólares y cheques de viajero se pueden cambiar en los bancos al cambio oficial, la mayoría de los hoteles (el cambio suele variar entre el oficial y el paralelo) y en las calles al precio paralelo. Los cheques de viajero poseen un poco menor de valor que el efectivo. El valor de cambio fluctúan, así que infórmese con un guía local una vez que llega a Perú.<br />La mayoría de las tarjetas de crédito son aceptadas en los hoteles, restaurantes y tiendas, sin embargo, la adquisición de la tarjeta de crédito será de acuerdo al cambio oficial y no al paralelo.",
+
+
+    propinasTitle: "Propinas e Impuestos",
+    propinasText: "En Perú, los restaurantes, bares y hoteles automáticamente le agregan un 10% a la cuenta. Y una modesta gratificación adicional (máximo 5%) se espera únicamente si el servicio fue realmente bueno. La Propina mínima de grandes grupos para los guías es de $2.00 a $3.00 por persona por día y los conductores deberán recibir una propina de aproximadamente la mitad por los grupos. Para individuales y parejas, la propina deberá ser tomada en consideración por el servicio personalizado y de acuerdo a su criterio. No es necesario una propina para los taxistas.",
+
+    hotelesTitle: "Hoteles",
+    hotelesText: "Un porcentaje del servicio será agregado a todas las cuentas de la habitación. Este porcentaje varia de acuerdo a la locación pero será enunciada el la cuanta. Los maleteros y la servidumbre generalmente reciben una propina de $1.00 por valija y $1.00 por habitación por noche.",
+
+    restaurantesTitle: "Restaurantes",
+    restauranteText: "Como regla general hay un pequeño impuesto por venta y un porcentaje de gratificación es agregado a las cuentas de los restaurantes. Estos impuestos y gratificaciones varían de acuerdo al lugar, pero el porcentaje agregado aparecen detallados en la cuenta. Es costumbre dejar una propina adicional así que porcentaje total de gratificación será entre un 15 - 20% por un excelente servicio.",
+
+    guiasTitle: "Guías Turísticas y choferes",
+    guiasText: "En grupos de turismo, el promedio de propinas para un guía de viaje con un grupo es de $7.00 a $12.00 por día de viaje. Cuando el guía no esta viajando con usted le sugerimos una propina de $3.00 a $5.00 por persona por un día completo y $1.00 a $2.00 por persona por medio día de excursión. La propina del chofer es usualmente la mitad de lo que se le da al guía. Por un auto privado, el guía recibe entre $5.00 y $7.00 por día completo y $3.00 por medio día.",
+
+    taxisTitle: "Taxis",
+    taxisText: "Todos los taxis deben tener una señal roja y blanca que diga 'Taxi' en el parabrisas. No hay contador así que arregle el precio antes de subirse. Los taxis de los hoteles y del aeropuerto tiene una cifra más alta que aquellos que encuentra en la calle, pero son mejores y más confiables. El taxista no espera una propina.",
+
+
+    articuosTitle: "Artículos Importados",
+    articuosText: "Los artículos que no son de origen peruano son más caros que en otro lado y no suelen estar disponibles para comprarlos. Algunos de los artículos más comúnmente necesarios incluyen rollos y equipos de cámara, repelente de insectos, protector solar, solución para lentes de contactos y binoculares. Un consejo sabio, si usa estos artículos tráigalos desde casa.",
+
+
+    afinesTitle: "Souvenirs y Afines",
+    afinesText: "Las mejores compras son las joyerías de oro y plata así como la amplia variedad de artesanías como chales tejidos a mano, pieles de alpaca y llama. Suéteres, alfombras y frazadas, adornos para la pared, cerámicas, trabajos en madera, artículos de paja y cuero. Consejo: un bolso extra siempre es necesario cuando es hora de regresar a casa con todas sus compras.",
+
+
+    fotografiasTitle: "Fotografías",
+    fotografiasText: "Es una costumbre que en varias áreas indígenas se dé una propina al fotógrafo. Esta propina puede ser dinero o un regalo como caramelos, lápices, lapiceros, etc. Además, artículos como cosméticos, lapiceras, remeras y calculadoras de mano pueden ser trocadas en los mercados indios por artesanías nativas.",  
+
+    zonasTitle: "Áridas zonas costeras",
+    zonasText: "(Centros turísticos más importantes - Lima, Trujillo, Ica, Nazca, Paracas) En general el clima es templado a cálido durante todo el año con muy poca precipitación. La temperatura más elevada en ésta área es de alrededor de 85°F y las más bajas alrededor de 50°F. De Junio a Octubre son los meses más fríos en Lima con un clima algo húmedo y nublado.",
+
+
+    SierraTitle: "Sierra o valles altos",
+    SierraText: "(Centros turísticos - Cusco, Puno, Machu Picchu, Arequipa, Huancayo, Huaraz). La mayoría de los días son apacibles y soleados (79° F la temperatura más alta) con noches frías (32° F). Hay una estación seca desde Mayo hasta Noviembre con estaciones lluviosas desde Diciembre hasta Abril. Machu Picchu es el lugar turístico más cálido mencionado previamente con promedios altos de 75° F y temperaturas bajas de 55° F mientras que Puno es el centro más frío de todos (66° F / 31° F). Puno siempre recibe nieve aguada durante la estación de lluvia.",
+
+
+    selvaTitle: "La Selva",
+    selvaText: "(Centros Turísticos - Puerto Maldonado, Iquitos). El clima es caluroso y húmedo (100° F / 70° F) con frecuentes lluvias durante todo el año.",
+
+
+    vestimentaTitle: "Vestimenta",
+    vestimentaText: "Ropa informal para destinos fuera de Lima. Para la mayoría de los destinos querrá usar capa por los cambios del clima. La ciudad cosmopolita de Lima llama a una variada vestimenta: ropa deportiva para usar de día, vestidos y sacoa para la cena en restaurantes elegantes).", 
+
+
+    articulosUtilesTitle: "Artículos útiles para incluir en la lista de equipaje:",
+    articulosUtilesText: [
+      "Una chaqueta liviana para las noches frías",
+      "Una sombrilla / paraguas",
+      "Repelente de insectos (excursiones en la selva y Machu Picchu)",
+      "Zapatillas o botas para caminar (caminatas en la selva / Machu Picchu)",
+      "Un par extra de zapatillas (excursiones en la selva - ya que estas podrían mojarse)",
+      "Loción bronceadora, protector solar, sombrero de ala ancha y anteojos de sol ( Machu Picchu, excursiones a la selva)",
+      "Una chaqueta y medias calientes (excursión a Puno)",
+      "Binoculares, cámara, pilas y muchos rollos",
+      "Cortavientos o una sudadera estilo chaqueta (Machu Picchu)",
+      "Pequeñas mochilas (Machu Picchu, excursión a la jungla)",
+    ],  
+
+
+    equipajeTitle: "Equipaje",
+    equipajeText: "Querrá una pequeña maleta para las excursiones al Machu Picchu y el Amazonas. Le sugerimos una que se pueda doblar, del tipo expandible - que se puede llevar dentro del equipaje. Esta es perfecta para pasar la noche y para llevar recuerdos cuando regrese a casa.",  
+
+
+    diferenciaTitle: "Diferencia horaria",
+    diferenciaText: "La hora en Perú es la misma que el horario Este estándar de los Estados Unidos.",
+    
+    voltajeTitle: "Voltaje Electrico",
+    voltajeText: "El voltaje eléctrico en Perú es de 220 voltios, 60 ciclos y los enchufes son con dos conexiones redondas. Aunque la mayoría de los hoteles tiene la opción de 110 voltios y otros tienen un adaptador para usar, creemos que es más conveniente que traiga el suyo propio.", 
+
+
+    idiomaTitle: "Idioma",
+    idiomaText: "Perú tiene dos lenguas oficiales, el español y el quechua. Inglés, francés y alemán son hablados en la mayoría de los hoteles.",
+
+    poblacionTitle: "Población",
+    poblacionText: "Aproximadamente 21 millones de habitantes. Hay más de 10 nacionalidades indias que alcanzan un 40% del total de la población del país.", 
+
+
+    horarioOficeTitle: "Horario de oficina",
+    horarioOficeText: "Bancos: 9:00am / 6:00pm Lunes - Viernes. 9:00am / 12:00pm los Sábados. Algunos banco tienen sus propios horarios. Tiendas: De Lunes a Viernes, generalmente de 10.00am a 1.00pm y de 3pm a 8.00pm. Algunas tiendas, centros comerciales y mercados pueden abrir Sábados y Domingo.",  
+
+
+    restauranteCenterTitle: "Restaurantes y Centros de entretenimiento: Lima",
+    restauranteCenterText: "Los restaurantes en Lima ofrecen la mejor cocina internacional y la mejor cocina peruana.<strong>  El Señorío de Sulco</strong>  reconocido por su extraordinaria comida criolla peruana y por su maravillosa vista al mar, está ubicado en el Malecón Cisneros 1470 (al final de la Av. Pardo) Miraflores (Teléfonos (51-1) 441-0389 / 441-0183); Tunupa - Lima , con su espectacular comida novo andina, ubicado en Miguel Dasso 159, San Isidro (Teléfonos (51-1) 421-4383 / 421-4215). Vale la pena probar: Pisco Sour , conchitas a la parmesana y el ceviche Peruano. Para observar, recomendamos los shows de los 'Danzantes de Tijeras' y de 'Perú Negro' en el <strong>  Sachún</strong> , que son impresionantes. Estos shows son parte del folclore y del arte criollo muy popular entre los Limeños. El espectáculo favorito para después de la cena. Tan solo disfrute del show y de una cerveza peruana o del Pisco Sour. Teléfono (51-1) 441-4465 y (51-1) 441-0123.",
+
+
+    cuscoTunupaTitle: "Cusco: el Tunupa",
+    cuscoTunupaText: "es un restaurante casual con un extraordinario show folclórico y un excepcional buffet criollo y andino, localizado en la Plaza de Armas, Portal Confituria 233 (Teléfono: (51-84) 25-2936).<strong> La Retama </strong>y el <strong>Andean Grill</strong> ambos ubicados también en la Paza de Armas y poseedores igualmente de una excelente comida y de muy buenos shows. <strong>La Retama </strong>está en el Portal de Panes 123 segundo nivel (Teléfono (51-84) 24-2620),y el <strong> Andean Grill </strong>está en el Portal de Panes 147 segundo nivel (Teléfonos (51-84) 24-3422. Debe probar: el lomo saltado (pequeños pedazos de carne tierna cocinada con cebollas y tomates que hacen una exquisita salsa, mezclada con papas y servida con arroz a un costado).   <br /> La mayoría de las grandes cadenas de comida rápida internacionales también están ubicadas en Perú",
+    
+    shopingTitle: "Shopping:",
+    shopingText: " Por la calidad de los productos de alpaca sugerimos dos tiendas en Lima. Alpaca Av. Larco 859 en Miraflores, teléfono (51-1) 447-7163 / 446-1687 y La Casa de la Alpaca Av. La Paz 665 en Miraflores, tel.(51-1) 447-6271. En Cusco Collection Santo Domingo 299, por el Hotel Libertador, tel 23-6581.",
+    
+    mientrasTitle: "Mientras esté en Perú",
+    mientrasText: "reúnase con su representante en el área de reclamo de equipaje o fuera del área, no siempre están permitidos estar en esta área. Allí, le darán un \"boleto turístico\" con el cual podrá entrar a todos los lugares visitados durante la excursión y algunos lugares que quiera visitar por cuenta propia. Recuerde siempre llevar este \"boleto turístico\".<br /> Su boleto de tren de y para Machu Picchu le indica la hora de partida desde Cusco y desde el Puente Ruinas (estación de Machu Picchu) o desde Aguas Calientes (un pueblo ubicado antes de Puente Ruinas). Si su representante de viaje se retrasa, tome un auto y vaya a la estación de tren de Machu Picchu por cuenta propia, a tan solo cinco minutos de todos los hoteles.",
+
+    
+    caminoIncaTitle: "Que Traer para el Camino del Inca",
+    caminoIncaText: [
+      "Mochila, calzado deportivo.",
+      "Botellas de agua, linterna, sombreo, bloqueador solar, repelente de insectos.",
+      "Ropa personal para el viaje.",
+    ],
+
+
+  },
+  en: {
+  
+      metaTitle: "Important Information for Your Trip | Peru Luxury Journeys",
+    metaDescription: "Read these guidelines to prepare for your travel itinerary to Machu Picchu.",
+    eyebrow: "Important Information",
+    title: "Useful Information",
+
+    trainTitle: "Welcome",
+    trainIntro: "We welcome you to this country of many dimensions and exciting adventures. Travel back in time as you visit the cultural centers of pre-Columbian civilizations. Enjoy modern Lima and marvel at the mysteries of futuristic Nazca. And, of course, there is always the fun of bargaining or trading with local people for alpaca wool sweaters or an exotic blowgun. To make your trip more enjoyable, we offer you the following information.",
+
+    requirementsTitle: "Public Holidays in Peru",
+    checklist: [
+      "January 1 New Year's Day",
+      "Good Friday",
+      "May 1 Labor Day",
+      "June 29 Saint Peter and Saint Paul",
+      "July 28 and 29 Independence Day",
+      "August 30 Saint Rose of Lima",
+      "October 8 Battle of Angamos",
+      "November 1 All Saints' Day",
+      "December 8 Immaculate Conception",
+      "December 25 Christmas Day",
+    ],
+
+    feriadoCusco: "Cusco",
+    cusco_feriados: [
+      "Cusco Cathedral: Sundays",
+    ],
+
+    documentation: "Documentation",
+    documentation_text: "A valid passport is required to enter Peru. U.S. citizens do not need a visa. Citizens of other countries should contact their local consulate to inquire about entry requirements. Travelers must also have proof of return or onward travel.",
+
+    ObjectTitle: "Valuables",
+    ObjectTitle_text: "We suggest that while sightseeing or shopping, you leave your passport and most of your money at the hotel. Carry only the cash you wish to spend or exchange at a particular time. It is also useful to carry a photocopy of the first page of your passport, as it may sometimes be required when cashing traveler's checks. This copy may also be helpful if your passport is stolen or lost.",
+
+    saludTitle: "Health",
+    saludTitle_text: "No vaccinations are required to enter Peru, but we recommend having a medical checkup before departure. However, due to the high altitudes in some parts of Peru, travelers with heart conditions or high blood pressure should consult their doctors before traveling. Bottled water is necessary in all destinations.",
+
+    monedaTitle: "Currency and Foreign Exchange",
+    monedaText: "The currency of Peru is the NUEVO SOL. Banknotes are available in denominations of 10, 20, 50, 100 and 200 Nuevos Soles. Coins are available in denominations of 5, 10, 20 and 50 centimos of one Nuevo Sol. There are also 1, 2 and 5 Nuevo Sol coins.<br /><br />U.S. dollars and traveler's checks can be exchanged at banks at the official exchange rate, at most hotels (where the exchange rate may vary between the official and parallel rates), and on the streets at the parallel market rate. Traveler's checks are worth slightly less than cash. Exchange rates fluctuate, so check with a local guide once you arrive in Peru.<br />Most credit cards are accepted at hotels, restaurants and shops. However, credit card transactions are processed at the official exchange rate rather than the parallel market rate.",
+
+    propinasTitle: "Tips and Taxes",
+    propinasText: "In Peru, restaurants, bars and hotels automatically add a 10% service charge to the bill. An additional modest tip (maximum 5%) is expected only if the service was truly excellent. For large tour groups, the minimum suggested tip for guides is $2.00 to $3.00 per person per day, while drivers should receive approximately half that amount. For individuals and couples, tipping should be based on the personalized service received and left at your discretion. Taxi drivers do not need to be tipped.",
+
+    hotelesTitle: "Hotels",
+    hotelesText: "A service charge will be added to all room bills. This percentage varies depending on the location but will be stated on the bill. Bellhops and housekeeping staff generally receive a tip of $1.00 per suitcase and $1.00 per room per night.",
+
+    restaurantesTitle: "Restaurants",
+    restauranteText: "As a general rule, a small sales tax and a service charge are added to restaurant bills. These taxes and service charges vary depending on the establishment, but the additional amounts are detailed on the bill. It is customary to leave an additional tip, bringing the total gratuity to between 15 - 20% for excellent service.",
+
+    guiasTitle: "Tour Guides and Drivers",
+    guiasText: "For group tours, the average tip for a tour guide traveling with the group is $7.00 to $12.00 per day. When the guide is not traveling with you, we suggest a tip of $3.00 to $5.00 per person for a full day and $1.00 to $2.00 per person for a half-day excursion. The driver's tip is usually half the amount given to the guide. For a private car, the guide receives between $5.00 and $7.00 for a full day and $3.00 for a half day.",
+
+    taxisTitle: "Taxis",
+    taxisText: "All taxis must display a red and white sign reading 'Taxi' on the windshield. There are no meters, so agree on the fare before getting in. Hotel and airport taxis charge higher fares than those found on the street, but they are better and more reliable. Taxi drivers do not expect tips.",
+
+    articuosTitle: "Imported Items",
+    articuosText: "Items that are not of Peruvian origin are more expensive than elsewhere and are not always readily available. Some of the most commonly needed items include camera film and equipment, insect repellent, sunscreen, contact lens solution and binoculars. A good piece of advice: if you use these items, bring them from home.",
+
+    afinesTitle: "Souvenirs and Other Items",
+    afinesText: "The best purchases include gold and silver jewelry, as well as a wide variety of handicrafts such as handwoven shawls, alpaca and llama wool products, sweaters, rugs and blankets, wall decorations, ceramics, woodwork, straw and leather goods. Tip: an extra bag is always useful when it is time to return home with all your purchases.",
+
+    fotografiasTitle: "Photography",
+    fotografiasText: "In many indigenous areas, it is customary to give a small tip to people who allow themselves to be photographed. This tip can be money or a gift such as candy, pencils, pens, etc. In addition, items such as cosmetics, pens, T-shirts and handheld calculators can be traded at local markets for native handicrafts.",
+
+    zonasTitle: "Arid Coastal Areas",
+    zonasText: "(Main tourist destinations - Lima, Trujillo, Ica, Nazca, Paracas) In general, the climate is mild to warm throughout the year, with very little rainfall. The highest temperature in this area is around 85°F and the lowest is around 50°F. June through October are the coldest months in Lima, with somewhat humid and cloudy weather.",
+
+    SierraTitle: "Highlands or Mountain Valleys",
+    SierraText: "(Tourist destinations - Cusco, Puno, Machu Picchu, Arequipa, Huancayo, Huaraz). Most days are pleasant and sunny (highest temperature of 79°F), with cold nights (32°F). There is a dry season from May through November and a rainy season from December through April. Machu Picchu is the warmest tourist destination mentioned above, with average high temperatures of 75°F and low temperatures of 55°F, while Puno is the coldest destination of all (66°F / 31°F). Puno often experiences sleet during the rainy season.",
+
+    selvaTitle: "The Jungle",
+    selvaText: "(Tourist destinations - Puerto Maldonado, Iquitos). The climate is hot and humid (100°F / 70°F), with frequent rainfall throughout the year.",
+
+    vestimentaTitle: "Clothing",
+    vestimentaText: "Casual clothing is recommended for destinations outside Lima. For most destinations, you will want to dress in layers due to changing weather conditions. The cosmopolitan city of Lima calls for a variety of clothing: casual wear during the day and dresses and jackets for dinner at elegant restaurants.",
+
+    articulosUtilesTitle: "Useful Items to Include on Your Packing List:",
+    articulosUtilesText: [
+      "A lightweight jacket for cold evenings",
+      "An umbrella",
+      "Insect repellent (for jungle excursions and Machu Picchu)",
+      "Walking shoes or boots (for jungle hikes / Machu Picchu)",
+      "An extra pair of shoes (for jungle excursions, as they may get wet)",
+      "Suntan lotion, sunscreen, a wide-brimmed hat and sunglasses (Machu Picchu, jungle excursions)",
+      "A jacket and warm socks (excursion to Puno)",
+      "Binoculars, a camera, batteries and plenty of film",
+      "A windbreaker or sweatshirt-style jacket (Machu Picchu)",
+      "Small backpacks (Machu Picchu, jungle excursions)",
+    ],
+
+    equipajeTitle: "Luggage",
+    equipajeText: "You will want a small bag for excursions to Machu Picchu and the Amazon. We suggest a foldable, expandable bag that can be carried inside your main luggage. It is perfect for overnight stays and for bringing home souvenirs.",
+
+    diferenciaTitle: "Time Difference",
+    diferenciaText: "The time in Peru is the same as Eastern Standard Time in the United States.",
+
+    voltajeTitle: "Electrical Voltage",
+    voltajeText: "The electrical voltage in Peru is 220 volts, 60 cycles, and electrical outlets have two round prongs. Although most hotels offer 110-volt outlets and others provide adapters, we believe it is more convenient to bring your own.",
+
+    idiomaTitle: "Language",
+    idiomaText: "Peru has two official languages, Spanish and Quechua. English, French and German are spoken in most hotels.",
+
+    poblacionTitle: "Population",
+    poblacionText: "Approximately 21 million inhabitants. There are more than 10 indigenous ethnic groups, which account for 40% of the country's total population.",
+
+    horarioOficeTitle: "Office Hours",
+    horarioOficeText: "Banks: 9:00am / 6:00pm Monday - Friday. 9:00am / 12:00pm on Saturdays. Some banks have their own schedules. Shops: Monday through Friday, generally from 10:00am to 1:00pm and from 3:00pm to 8:00pm. Some shops, shopping centers and markets may also open on Saturdays and Sundays.",
+
+    restauranteCenterTitle: "Restaurants and Entertainment Centers: Lima",
+    restauranteCenterText: "Restaurants in Lima offer the best in international and Peruvian cuisine.<strong> El Señorío de Sulco</strong> is renowned for its extraordinary Peruvian Creole cuisine and wonderful ocean views. It is located at Malecón Cisneros 1470 (at the end of Av. Pardo), Miraflores (Telephone (51-1) 441-0389 / 441-0183); Tunupa - Lima, with its spectacular Novo-Andean cuisine, is located at Miguel Dasso 159, San Isidro (Telephone (51-1) 421-4383 / 421-4215). Worth trying: Pisco Sour, Parmesan scallops and Peruvian ceviche. For entertainment, we recommend the 'Danzantes de Tijeras' and 'Perú Negro' shows at <strong>Sachún</strong>, which are impressive. These shows are part of the folklore and Creole art that are very popular among the people of Lima. They are a favorite after-dinner attraction. Simply enjoy the show with a Peruvian beer or a Pisco Sour. Telephone (51-1) 441-4465 and (51-1) 441-0123.",
+
+    cuscoTunupaTitle: "Cusco: Tunupa",
+    cuscoTunupaText: "is a casual restaurant featuring an extraordinary folkloric show and an exceptional Creole and Andean buffet, located at Plaza de Armas, Portal Confituria 233 (Telephone: (51-84) 25-2936). <strong>La Retama</strong> and <strong>Andean Grill</strong> are also located at Plaza de Armas and offer excellent food and very good shows. <strong>La Retama</strong> is located at Portal de Panes 123, second floor (Telephone (51-84) 24-2620), and <strong>Andean Grill</strong> is located at Portal de Panes 147, second floor (Telephone (51-84) 24-3422). You must try lomo saltado (small pieces of tender beef cooked with onions and tomatoes to create an exquisite sauce, mixed with potatoes and served with rice on the side).   <br /> Most major international fast-food chains are also located in Peru.",
+
+    shopingTitle: "Shopping:",
+    shopingText: "For quality alpaca products, we recommend two shops in Lima. Alpaca, Av. Larco 859 in Miraflores, telephone (51-1) 447-7163 / 446-1687, and La Casa de la Alpaca, Av. La Paz 665 in Miraflores, telephone (51-1) 447-6271. In Cusco, Collection, Santo Domingo 299, near Hotel Libertador, telephone 23-6581.",
+
+    mientrasTitle: "While in Peru",
+    mientrasText: "Meet your representative at the baggage claim area or outside the area, as representatives are not always allowed inside. There, you will be given a 'tourist ticket' that allows you to enter all the sites visited during your excursion, as well as some places you may wish to visit on your own. Always remember to carry this 'tourist ticket'.<br /> Your train ticket to and from Machu Picchu indicates the departure time from Cusco and from Puente Ruinas (Machu Picchu station) or Aguas Calientes (a town located before Puente Ruinas). If your travel representative is delayed, take a taxi to the Machu Picchu train station on your own. It is only five minutes away from all the hotels.",
+
+    caminoIncaTitle: "What to Bring for the Inca Trail",
+    caminoIncaText: [
+      "Backpack, sports shoes.",
+      "Water bottles, flashlight, hat, sunscreen and insect repellent.",
+      "Personal clothing for the trip.",
+    ],
+  
+  },
+  pt: {
+     metaTitle: "Informações Importantes para sua Viagem | Peru Luxury Journeys",
+    metaDescription: "Leia estas orientações para preparar seu roteiro de viagem a Machu Picchu.",
+    eyebrow: "Informações Importantes",
+    title: "Informações Úteis",
+
+    trainTitle: "Boas-vindas",
+    trainIntro: "Seja bem-vindo a este país de muitas dimensões e aventuras emocionantes. Uma viagem ao passado enquanto você visita os centros culturais das civilizações pré-colombianas. Aproveite a Lima moderna e maravilhe-se com os mistérios da futurística Nazca. E, naturalmente, há sempre a diversão de pechinchar ou negociar com os habitantes locais para comprar suéteres de lã de alpaca ou uma exótica zarabatana. Para tornar sua viagem ainda mais agradável, oferecemos as seguintes informações.",
+
+    requirementsTitle: "Feriados no Peru",
+    checklist: [
+      "1º de janeiro Ano-Novo",
+      "Sexta-feira Santa",
+      "1º de maio Dia do Trabalhador",
+      "29 de junho São Pedro e São Paulo",
+      "28 e 29 de julho Dia da Independência",
+      "30 de agosto Santa Rosa de Lima",
+      "8 de outubro Combate de Angamos",
+      "1º de novembro Dia de Todos os Santos",
+      "8 de dezembro Imaculada Conceição",
+      "25 de dezembro Natal",
+    ],
+
+    feriadoCusco: "Cusco",
+    cusco_feriados: [
+      "Catedral de Cusco: Domingos",
+    ],
+
+    documentation: "Documentação",
+    documentation_text: "É necessário apresentar um passaporte válido para entrar no Peru. Cidadãos dos Estados Unidos não precisam de visto. Cidadãos de outros países devem entrar em contato com o consulado para consultar os requisitos de entrada. Os viajantes também devem apresentar comprovante de passagem de retorno ou de continuação da viagem.",
+
+    ObjectTitle: "Objetos de Valor",
+    ObjectTitle_text: "Sugerimos que, durante os passeios ou compras, você deixe seu passaporte e a maior parte do dinheiro no hotel. Leve consigo apenas o dinheiro que pretende gastar ou trocar em determinado momento. Também é útil levar uma fotocópia da primeira página do passaporte, pois em alguns casos ela pode ser necessária para trocar cheques de viagem. Essa cópia também poderá ser útil caso seu passaporte seja roubado ou perdido.",
+
+    saludTitle: "Saúde",
+    saludTitle_text: "Nenhuma vacina é obrigatória para entrar no Peru, mas recomendamos fazer uma avaliação médica antes da partida. No entanto, devido às grandes altitudes em algumas regiões do Peru, viajantes com problemas cardíacos ou pressão alta devem consultar seus médicos antes da viagem. Água engarrafada é necessária em todos os destinos.",
+
+    monedaTitle: "Moeda e Câmbio",
+    monedaText: "A moeda do Peru é o NOVO SOL. As notas estão disponíveis nos valores de 10, 20, 50, 100 e 200 Novos Soles. As moedas são de 5, 10, 20 e 50 centavos de um Novo Sol. Também existem moedas de 1, 2 e 5 Novos Soles.<br /><br />Dólares americanos e cheques de viagem podem ser trocados nos bancos pela taxa de câmbio oficial, na maioria dos hotéis (onde a taxa pode variar entre a oficial e a paralela) e nas ruas pela cotação do mercado paralelo. Os cheques de viagem têm um valor ligeiramente inferior ao dinheiro em espécie. As taxas de câmbio variam, portanto, consulte um guia local assim que chegar ao Peru.<br />A maioria dos cartões de crédito é aceita em hotéis, restaurantes e lojas. No entanto, as transações com cartão de crédito são realizadas pela taxa de câmbio oficial, e não pela cotação do mercado paralelo.",
+
+    propinasTitle: "Gorjetas e Impostos",
+    propinasText: "No Peru, restaurantes, bares e hotéis acrescentam automaticamente uma taxa de serviço de 10% à conta. Uma gorjeta adicional modesta (máximo de 5%) é esperada apenas quando o serviço foi realmente excelente. Para grandes grupos de turismo, a gorjeta mínima sugerida para os guias é de US$ 2,00 a US$ 3,00 por pessoa por dia, enquanto os motoristas devem receber aproximadamente a metade desse valor. Para viajantes individuais e casais, a gorjeta deve ser considerada de acordo com o serviço personalizado recebido e fica a critério de cada pessoa. Não é necessário dar gorjeta aos taxistas.",
+
+    hotelesTitle: "Hotéis",
+    hotelesText: "Uma porcentagem referente ao serviço será acrescentada a todas as contas dos quartos. Esse percentual varia de acordo com a localização, mas estará indicado na conta. Mensageiros e funcionários da limpeza geralmente recebem uma gorjeta de US$ 1,00 por mala e US$ 1,00 por quarto por noite.",
+
+    restaurantesTitle: "Restaurantes",
+    restauranteText: "Como regra geral, um pequeno imposto sobre vendas e uma taxa de serviço são acrescentados às contas dos restaurantes. Esses impostos e taxas variam de acordo com o estabelecimento, mas os valores adicionais aparecem detalhados na conta. É costume deixar uma gorjeta adicional, de modo que o total das gratificações fique entre 15 - 20% quando o serviço for excelente.",
+
+    guiasTitle: "Guias Turísticos e Motoristas",
+    guiasText: "Em excursões em grupo, a gorjeta média para um guia que acompanha o grupo durante a viagem é de US$ 7,00 a US$ 12,00 por dia. Quando o guia não estiver viajando com você, sugerimos uma gorjeta de US$ 3,00 a US$ 5,00 por pessoa para um dia inteiro e de US$ 1,00 a US$ 2,00 por pessoa para uma excursão de meio dia. A gorjeta do motorista geralmente corresponde à metade do valor dado ao guia. Para um carro particular, o guia recebe entre US$ 5,00 e US$ 7,00 por dia inteiro e US$ 3,00 por meio dia.",
+
+    taxisTitle: "Táxis",
+    taxisText: "Todos os táxis devem ter uma placa vermelha e branca com a palavra 'Taxi' no para-brisa. Não há taxímetro, portanto, combine o preço antes de entrar no veículo. Os táxis dos hotéis e do aeroporto cobram valores mais altos do que aqueles encontrados nas ruas, mas são melhores e mais confiáveis. Os taxistas não esperam gorjetas.",
+
+    articuosTitle: "Artigos Importados",
+    articuosText: "Os artigos que não são de origem peruana são mais caros do que em outros lugares e nem sempre estão disponíveis para compra. Alguns dos itens mais comumente necessários incluem filmes e equipamentos fotográficos, repelente de insetos, protetor solar, solução para lentes de contato e binóculos. Um bom conselho: se você utiliza esses produtos, traga-os de casa.",
+
+    afinesTitle: "Lembranças e Produtos Artesanais",
+    afinesText: "As melhores compras incluem joias de ouro e prata, além de uma grande variedade de artesanatos, como xales tecidos à mão, produtos de lã de alpaca e lhama, suéteres, tapetes e cobertores, enfeites de parede, cerâmicas, trabalhos em madeira, artigos de palha e couro. Dica: uma bolsa extra é sempre útil na hora de voltar para casa com todas as suas compras.",
+
+    fotografiasTitle: "Fotografias",
+    fotografiasText: "Em muitas comunidades indígenas, é costume dar uma pequena gorjeta às pessoas que permitem ser fotografadas. Essa gorjeta pode ser em dinheiro ou um presente, como doces, lápis, canetas etc. Além disso, artigos como cosméticos, canetas, camisetas e calculadoras de mão podem ser trocados nos mercados locais por artesanatos nativos.",
+
+    zonasTitle: "Áridas Regiões Costeiras",
+    zonasText: "(Principais destinos turísticos - Lima, Trujillo, Ica, Nazca, Paracas) Em geral, o clima é ameno a quente durante todo o ano, com pouquíssima precipitação. A temperatura mais alta nessa região é de aproximadamente 85°F e a mais baixa é de aproximadamente 50°F. De junho a outubro são os meses mais frios em Lima, com clima um pouco úmido e nublado.",
+
+    SierraTitle: "Serra ou Vales de Altitude",
+    SierraText: "(Destinos turísticos - Cusco, Puno, Machu Picchu, Arequipa, Huancayo, Huaraz). A maioria dos dias é agradável e ensolarada (temperatura máxima de 79°F), com noites frias (32°F). Há uma estação seca de maio a novembro e uma estação chuvosa de dezembro a abril. Machu Picchu é o destino turístico mais quente mencionado anteriormente, com temperaturas máximas médias de 75°F e mínimas de 55°F, enquanto Puno é o destino mais frio de todos (66°F / 31°F). Puno costuma registrar chuva congelada durante a estação chuvosa.",
+
+    selvaTitle: "A Selva",
+    selvaText: "(Destinos turísticos - Puerto Maldonado, Iquitos). O clima é quente e úmido (100°F / 70°F), com chuvas frequentes durante todo o ano.",
+
+    vestimentaTitle: "Vestuário",
+    vestimentaText: "Recomendamos roupas casuais para os destinos fora de Lima. Na maioria dos destinos, é aconselhável vestir-se em camadas devido às mudanças climáticas. A cosmopolita cidade de Lima pede uma variedade de roupas: roupas esportivas para o dia e vestidos e casacos para jantar em restaurantes elegantes.",
+
+    articulosUtilesTitle: "Itens Úteis para Incluir na Lista de Bagagem:",
+    articulosUtilesText: [
+      "Uma jaqueta leve para as noites frias",
+      "Um guarda-chuva",
+      "Repelente de insetos (para excursões na selva e Machu Picchu)",
+      "Tênis ou botas para caminhada (trilhas na selva / Machu Picchu)",
+      "Um par extra de tênis (para excursões na selva, pois podem ficar molhados)",
+      "Loção bronzeadora, protetor solar, chapéu de abas largas e óculos de sol (Machu Picchu, excursões na selva)",
+      "Uma jaqueta e meias quentes (excursão a Puno)",
+      "Binóculos, câmera, pilhas e muitos filmes fotográficos",
+      "Corta-vento ou jaqueta estilo moletom (Machu Picchu)",
+      "Mochilas pequenas (Machu Picchu, excursões na selva)",
+    ],
+
+    equipajeTitle: "Bagagem",
+    equipajeText: "Você precisará de uma pequena bolsa para as excursões a Machu Picchu e à Amazônia. Sugerimos uma bolsa dobrável e expansível, que possa ser transportada dentro da bagagem principal. Ela é perfeita para passar a noite e para levar lembranças na viagem de volta para casa.",
+
+    diferenciaTitle: "Diferença de Horário",
+    diferenciaText: "O horário do Peru é o mesmo do Horário Padrão do Leste dos Estados Unidos.",
+
+    voltajeTitle: "Voltagem Elétrica",
+    voltajeText: "A voltagem elétrica no Peru é de 220 volts, 60 ciclos, e as tomadas possuem dois pinos redondos. Embora a maioria dos hotéis ofereça opções de 110 volts e outros disponibilizem adaptadores, acreditamos que seja mais conveniente trazer o seu próprio.",
+
+    idiomaTitle: "Idioma",
+    idiomaText: "O Peru possui dois idiomas oficiais: espanhol e quéchua. Inglês, francês e alemão são falados na maioria dos hotéis.",
+
+    poblacionTitle: "População",
+    poblacionText: "Aproximadamente 21 milhões de habitantes. Existem mais de 10 grupos étnicos indígenas, que representam 40% da população total do país.",
+
+    horarioOficeTitle: "Horário de Funcionamento",
+    horarioOficeText: "Bancos: das 9h às 18h de segunda a sexta-feira. Das 9h às 12h aos sábados. Alguns bancos possuem horários próprios. Lojas: de segunda a sexta-feira, geralmente das 10h às 13h e das 15h às 20h. Algumas lojas, centros comerciais e mercados também podem abrir aos sábados e domingos.",
+
+    restauranteCenterTitle: "Restaurantes e Centros de Entretenimento: Lima",
+    restauranteCenterText: "Os restaurantes de Lima oferecem o melhor da culinária internacional e peruana.<strong> El Señorío de Sulco</strong> é reconhecido por sua extraordinária comida criolla peruana e por sua maravilhosa vista para o mar. Está localizado em Malecón Cisneros 1470 (no final da Av. Pardo), Miraflores (Telefones (51-1) 441-0389 / 441-0183); Tunupa - Lima, com sua espetacular culinária novo-andina, está localizado em Miguel Dasso 159, San Isidro (Telefones (51-1) 421-4383 / 421-4215). Vale a pena experimentar: Pisco Sour, vieiras à parmesana e o ceviche peruano. Para entretenimento, recomendamos os espetáculos dos 'Danzantes de Tijeras' e do 'Perú Negro' no <strong>Sachún</strong>, que são impressionantes. Esses espetáculos fazem parte do folclore e da arte criolla, muito populares entre os moradores de Lima. São uma das atrações favoritas após o jantar. Basta aproveitar o espetáculo com uma cerveja peruana ou um Pisco Sour. Telefone (51-1) 441-4465 e (51-1) 441-0123.",
+
+    cuscoTunupaTitle: "Cusco: Tunupa",
+    cuscoTunupaText: "é um restaurante casual que oferece um extraordinário espetáculo folclórico e um excepcional bufê criollo e andino, localizado na Plaza de Armas, Portal Confituria 233 (Telefone: (51-84) 25-2936). <strong>La Retama</strong> e <strong>Andean Grill</strong> também estão localizados na Plaza de Armas e oferecem excelente comida e ótimos espetáculos. <strong>La Retama</strong> fica no Portal de Panes 123, segundo andar (Telefone (51-84) 24-2620), e o <strong>Andean Grill</strong> fica no Portal de Panes 147, segundo andar (Telefone (51-84) 24-3422). Você deve experimentar o lomo saltado (pequenos pedaços de carne macia preparados com cebolas e tomates, formando um molho delicioso, misturados com batatas e servidos com arroz à parte).   <br /> A maioria das grandes redes internacionais de fast-food também está presente no Peru.",
+
+    shopingTitle: "Compras:",
+    shopingText: "Pela qualidade dos produtos de alpaca, recomendamos duas lojas em Lima. Alpaca, Av. Larco 859 em Miraflores, telefone (51-1) 447-7163 / 446-1687, e La Casa de la Alpaca, Av. La Paz 665 em Miraflores, telefone (51-1) 447-6271. Em Cusco, Collection, Santo Domingo 299, próximo ao Hotel Libertador, telefone 23-6581.",
+
+    mientrasTitle: "Durante sua Estadia no Peru",
+    mientrasText: "Encontre seu representante na área de retirada de bagagens ou do lado de fora dessa área, pois nem sempre é permitido que ele permaneça nesse local. Lá, você receberá um 'bilhete turístico', que permitirá a entrada em todos os locais visitados durante a excursão e em alguns outros lugares que desejar conhecer por conta própria. Lembre-se sempre de levar esse 'bilhete turístico'.<br /> Sua passagem de trem de ida e volta para Machu Picchu indica o horário de partida de Cusco e de Puente Ruinas (estação de Machu Picchu) ou de Aguas Calientes (uma cidade localizada antes de Puente Ruinas). Se o seu representante de viagem se atrasar, pegue um táxi e vá por conta própria até a estação de trem de Machu Picchu, que fica a apenas cinco minutos de todos os hotéis.",
+
+    caminoIncaTitle: "O Que Levar para a Trilha Inca",
+    caminoIncaText: [
+      "Mochila, calçados esportivos.",
+      "Garrafas de água, lanterna, chapéu, protetor solar e repelente de insetos.",
+      "Roupas pessoais para a viagem.",
+    ],
+  },
+}[lang];
+---
+
+<BaseLayout  fullscreen={true}
+  title={copy.metaTitle} 
+  description={copy.metaDescription}
+>
+  <style>
+    /* ═══════════════════════════════════════════════════════════════════
+       Important Info Page - Estilos consistentes con global.css
+       Optimizado para iPad y todos los dispositivos
+       ═══════════════════════════════════════════════════════════════════ */
+    
+    /* ── Reset adicional para iPad ── */
+    .info-hero,
+    .info-content,
+    .info-container,
+    .info-section,
+    .critical-notice,
+    .info-table {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ── Hero Section optimizada ── */
+    .info-hero {
+      position: relative;
+      height: 45vh;
+      min-height: 320px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a2a1a 0%, #0e1a0f 100%);
+      overflow: hidden;
+    }
+
+    /* Fix para iPad: altura correcta */
+    @supports (height: 100dvh) {
+      .info-hero {
+        height: 45dvh;
+        min-height: 320px;
+      }
+    }
+
+    .info-hero__overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(71, 138, 61, 0.15), transparent 70%);
+      pointer-events: none;
+    }
+
+    .info-hero__content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .info-hero__eyebrow {
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.65);
+      display: block;
+      margin-bottom: 20px;
+    }
+
+    .info-hero__title {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 5vw, 64px);
+      font-weight: 300;
+      color: #fff;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .info-hero__rule {
+      width: 56px;
+      height: 2px;
+      background: var(--color-verdec);
+      margin: 28px auto 0;
+    }
+
+    /* ── Contenido principal (fondo blanco/cream) ── */
+    .info-content {
+      background: white;
+      color: var(--color-dark);
+      padding: 80px var(--section-px);
+    }
+
+    .info-container {
+      max-width: 900px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* ── Secciones ── */
+    .info-section {
+      margin-bottom: 64px;
+    }
+
+    .info-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-section h2 {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--color-verdec);
+      margin-bottom: 24px;
+      border-left: 3px solid var(--color-verde);
+      padding-left: 15px;
+    }
+
+    .info-section p {
+      font-size: 16px;
+      font-weight: 300;
+      line-height: 1.85;
+      color: #525252;
+      margin-bottom: 20px;
+    }
+
+    .info-section ul {
+      padding-left: 24px;
+      margin-bottom: 20px;
+    }
+
+    .info-section li {
+      font-size: 15px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: #525252;
+      margin-bottom: 8px;
+    }
+
+    .info-section strong {
+      color: var(--color-darker);
+      font-weight: 600;
+    }
+
+    .info-section em {
+      font-style: italic;
+      color: #666;
+    }
+
+    /* ── Alerta crítica ── */
+    .critical-notice {
+      background: rgba(62, 75, 60, 0.05);
+      border-left: 4px solid var(--color-verdec);
+      padding: 28px 32px;
+      margin: 32px 0;
+      border-radius: 4px;
+    }
+
+    .critical-notice h3 {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-verdec);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .critical-notice p {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .critical-notice ul {
+      margin-bottom: 0;
+    }
+
+    .critical-notice li {
+      font-size: 14px;
+    }
+
+    /* ── Tablas ── */
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0 32px;
+      font-size: 14px;
+    }
+
+    .info-table th {
+      background: rgba(62, 75, 60, 0.06);
+      color: var(--color-darker);
+      text-align: left;
+      padding: 14px 18px;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--color-verde);
+    }
+
+    .info-table td {
+      padding: 14px 18px;
+      border-bottom: 1px solid rgba(62, 75, 60, 0.1);
+      font-weight: 300;
+      color: #525252;
+    }
+
+    /* ── Botón ── */
+    .btn-container {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 40px;
+      background: var(--color-verdec);
+      color: #fff;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+      text-align: center;
+    }
+
+    .btn-action:hover {
+      background: var(--color-verde);
+      transform: translateY(-2px);
+    }
+
+    .btn-action:active {
+      transform: translateY(0);
+    }
+
+    /* ── Footer de la página ── */
+    .info-footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(62, 75, 60, 0.15);
+      text-align: center;
+      font-size: 12px;
+      font-weight: 300;
+      color: #888;
+      letter-spacing: 0.02em;
+    }
+
+    /* ═══════════════════════════════════════════════════════════════════
+       RESPONSIVE: iPad (768px - 1024px) y todos los dispositivos
+       ═══════════════════════════════════════════════════════════════════ */
+
+    /* ── iPad Landscape (1024px - 1180px) ── */
+    @media (min-width: 1024px) and (max-width: 1180px) and (orientation: landscape) {
+      .info-content {
+        padding: 64px var(--section-px);
+      }
+      
+      .info-container {
+        max-width: 800px;
+      }
+      
+      .info-section {
+        margin-bottom: 48px;
+      }
+      
+      .info-section h2 {
+        font-size: 13px;
+      }
+      
+      .info-section p,
+      .info-section li {
+        font-size: 15px;
+      }
+      
+      .critical-notice {
+        padding: 24px 28px;
+      }
+    }
+
+    /* ── iPad Portrait y tablets (768px - 1024px) ── */
+    @media (min-width: 768px) and (max-width: 1024px) {
+      .info-hero {
+        height: 40vh;
+        min-height: 300px;
+      }
+      
+      @supports (height: 100dvh) {
+        .info-hero {
+          height: 40dvh;
+        }
+      }
+      
+      .info-hero__title {
+        font-size: clamp(42px, 6vw, 56px);
+      }
+      
+      .info-content {
+        padding: 64px var(--section-px);
+      }
+      
+      .info-container {
+        max-width: 720px;
+      }
+      
+      .info-section {
+        margin-bottom: 52px;
+      }
+      
+      .info-section h2 {
+        font-size: 13px;
+        letter-spacing: 0.2em;
+      }
+      
+      .info-section p,
+      .info-section li {
+        font-size: 15px;
+        line-height: 1.8;
+      }
+      
+      .critical-notice {
+        padding: 24px 28px;
+      }
+      
+      .critical-notice h3 {
+        font-size: 12px;
+      }
+      
+      .critical-notice p,
+      .critical-notice li {
+        font-size: 14px;
+      }
+      
+      .info-table th,
+      .info-table td {
+        padding: 12px 16px;
+      }
+      
+      .info-table th {
+        font-size: 11px;
+      }
+      
+      .info-table td {
+        font-size: 13px;
+      }
+      
+      .btn-action {
+        padding: 14px 36px;
+        font-size: 10.5px;
+      }
+      
+      .info-footer {
+        margin-top: 52px;
+        padding-top: 28px;
+      }
+    }
+
+    /* ── Móviles grandes (601px - 767px) ── */
+    @media (min-width: 601px) and (max-width: 767px) {
+      .info-hero {
+        height: 38vh;
+        min-height: 280px;
+      }
+      
+      .info-hero__title {
+        font-size: clamp(34px, 5.5vw, 44px);
+      }
+      
+      .info-hero__eyebrow {
+        font-size: 10px;
+        letter-spacing: 0.35em;
+      }
+      
+      .info-content {
+        padding: 56px var(--section-px);
+      }
+      
+      .info-section {
+        margin-bottom: 48px;
+      }
+      
+      .info-section h2 {
+        font-size: 12px;
+        letter-spacing: 0.18em;
+      }
+      
+      .info-section p,
+      .info-section li {
+        font-size: 14px;
+      }
+      
+      .critical-notice {
+        padding: 20px 24px;
+      }
+      
+      .critical-notice h3 {
+        font-size: 11px;
+      }
+      
+      .critical-notice p,
+      .critical-notice li {
+        font-size: 13px;
+      }
+      
+      .info-table th,
+      .info-table td {
+        padding: 10px 14px;
+      }
+      
+      .info-table th {
+        font-size: 10px;
+      }
+      
+      .info-table td {
+        font-size: 12px;
+      }
+      
+      .btn-action {
+        padding: 12px 32px;
+        font-size: 10px;
+        letter-spacing: 0.2em;
+      }
+    }
+
+    /* ── Móviles pequeños (480px - 600px) ── */
+    @media (min-width: 480px) and (max-width: 600px) {
+      .info-hero {
+        height: 35vh;
+        min-height: 260px;
+      }
+      
+      .info-hero__title {
+        font-size: clamp(30px, 5vw, 38px);
+      }
+      
+      .info-hero__eyebrow {
+        font-size: 9px;
+        letter-spacing: 0.3em;
+        margin-bottom: 12px;
+      }
+      
+      .info-hero__rule {
+        margin-top: 20px;
+      }
+      
+      .info-content {
+        padding: 48px var(--section-px);
+      }
+      
+      .info-section {
+        margin-bottom: 40px;
+      }
+      
+      .info-section h2 {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        padding-left: 12px;
+        margin-bottom: 18px;
+      }
+      
+      .info-section p,
+      .info-section li {
+        font-size: 13.5px;
+      }
+      
+      .critical-notice {
+        padding: 18px 20px;
+        margin: 24px 0;
+      }
+      
+      .critical-notice h3 {
+        font-size: 10px;
+        letter-spacing: 0.1em;
+      }
+      
+      .critical-notice p,
+      .critical-notice li {
+        font-size: 13px;
+      }
+      
+      /* Tablas en modo cards para móviles */
+      .info-table,
+      .info-table tbody,
+      .info-table tr,
+      .info-table td,
+      .info-table th {
+        display: block;
+      }
+      
+      .info-table thead {
+        display: none;
+      }
+      
+      .info-table tr {
+        margin-bottom: 16px;
+        border: 1px solid rgba(62, 75, 60, 0.12);
+        border-radius: 8px;
+        background: #fff;
+      }
+      
+      .info-table td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 16px;
+        border-bottom: 1px solid rgba(62, 75, 60, 0.08);
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      
+      .info-table td:last-child {
+        border-bottom: none;
+      }
+      
+      .info-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        font-size: 11px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--color-verde);
+        min-width: 110px;
+      }
+      
+      .btn-action {
+        padding: 12px 28px;
+        font-size: 9.5px;
+        letter-spacing: 0.18em;
+      }
+      
+      .info-footer {
+        margin-top: 40px;
+        padding-top: 24px;
+        font-size: 10px;
+      }
+    }
+
+    /* ── Móviles muy pequeños (hasta 479px) ── */
+    @media (max-width: 479px) {
+      .info-hero {
+        height: 40vh;
+        min-height: 320px;
+      }
+      
+      .info-hero__title {
+        font-size: 28px;
+      }
+      
+      .info-hero__eyebrow {
+        font-size: 8px;
+        letter-spacing: 0.25em;
+        margin-bottom: 12px;
+      }
+      
+      .info-hero__rule {
+        width: 40px;
+        margin-top: 16px;
+      }
+      
+      .info-content {
+        padding: 40px var(--section-px);
+      }
+      
+      .info-section {
+        margin-bottom: 36px;
+      }
+      
+      .info-section h2 {
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        padding-left: 10px;
+        margin-bottom: 16px;
+      }
+      
+      .info-section p,
+      .info-section li {
+        font-size: 13px;
+        line-height: 1.7;
+      }
+      
+      .info-section ul {
+        padding-left: 18px;
+      }
+      
+      .critical-notice {
+        padding: 16px 18px;
+        margin: 20px 0;
+      }
+      
+      .critical-notice h3 {
+        font-size: 9px;
+        letter-spacing: 0.08em;
+        margin-bottom: 12px;
+      }
+      
+      .critical-notice p,
+      .critical-notice li {
+        font-size: 12px;
+      }
+      
+      /* Tablas modo cards */
+      .info-table,
+      .info-table tbody,
+      .info-table tr,
+      .info-table td,
+      .info-table th {
+        display: block;
+      }
+      
+      .info-table thead {
+        display: none;
+      }
+      
+      .info-table tr {
+        margin-bottom: 14px;
+        border: 1px solid rgba(62, 75, 60, 0.12);
+        border-radius: 8px;
+        background: #fff;
+      }
+      
+      .info-table td {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        padding: 10px 14px;
+        border-bottom: 1px solid rgba(62, 75, 60, 0.08);
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      
+      .info-table td:last-child {
+        border-bottom: none;
+      }
+      
+      .info-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        font-size: 10px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--color-verde);
+        min-width: 100px;
+      }
+      
+      .btn-container {
+        margin: 32px 0 16px;
+      }
+      
+      .btn-action {
+        padding: 12px 24px;
+        font-size: 9px;
+        letter-spacing: 0.16em;
+        width: 100%;
+        max-width: 280px;
+      }
+      
+      .info-footer {
+        margin-top: 36px;
+        padding-top: 20px;
+        font-size: 9px;
+      }
+    }
+
+    /* ── Fix para iPad con touch y hover ── */
+    @media (hover: none) and (pointer: coarse) {
+      .btn-action:hover {
+        transform: none;
+        background: var(--color-verdec);
+      }
+      
+      .btn-action:active {
+        background: var(--color-verde);
+        transform: scale(0.98);
+      }
+    }
+
+    /* ── Fix para iPad Pro 12.9" ── */
+    @media (min-width: 1024px) and (max-width: 1366px) and (min-height: 1024px) {
+      .info-content {
+        padding: 80px var(--section-px);
+      }
+      
+      .info-container {
+        max-width: 800px;
+      }
+      
+      .info-section p,
+      .info-section li {
+        font-size: 17px;
+        line-height: 1.9;
+      }
+    }
+
+    /* ── Mejora de legibilidad en todos los dispositivos ── */
+    @media (prefers-color-scheme: light) {
+      .info-content {
+        background: var(--color-cream);
+      }
+    }
+
+    /* ── Accesibilidad: reducir movimiento ── */
+    @media (prefers-reduced-motion: reduce) {
+      .btn-action,
+      .btn-action:hover {
+        transition: none;
+        transform: none;
+      }
+    }
+  </style>
+
+  <!-- Hero con estilo consistente -->
+  <div class="info-hero" style="height: 75vh;">
+    <div class="info-hero__overlay"></div>
+    <div class="info-hero__content" data-reveal="fade-up">
+      <h1 class="info-hero__title" set:html={copy.title}></h1>
+      <div class="info-hero__rule"></div>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="info-content">
+    <div class="info-container">
+      
+      <!-- Sección 1 -->
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.trainTitle}</h2>
+        <p set:html={copy.trainIntro}></p>
+        
+       
+      </div>
+
+      <!-- Sección 2 -->
+      <div class="info-section" data-reveal="fade-up" data-delay="100">
+        <h2>{copy.requirementsTitle}</h2>
+        <ul>
+          {copy.checklist.map((item) => <li>{item}</li>)}
+        </ul>  
+        <h2>{copy.feriadoCusco}</h2>  
+        <ul>
+          {copy.cusco_feriados.map((item) => <li>{item}</li>)}
+        </ul> 
+      </div>
+
+
+      <!-- Sección 1 -->
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.documentation}</h2>
+        <p set:html={copy.documentation_text}></p>
+        
+       
+      </div>
+
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.ObjectTitle}</h2>
+        <p set:html={copy.ObjectTitle_text}></p>
+        
+       
+      </div>
+
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.saludTitle}</h2>
+        <p set:html={copy.saludTitle_text}></p>
+        
+       
+      </div>
+
+       <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.monedaTitle}</h2>
+        <p set:html={copy.monedaText}></p>
+        
+       
+      </div>
+
+
+             <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.propinasTitle}</h2>
+        <p set:html={copy.propinasText}></p>
+        
+       
+      </div>
+
+
+            <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.hotelesTitle}</h2>
+        <p set:html={copy.hotelesText}></p>
+        
+       
+      </div>
+
+
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.restaurantesTitle}</h2>
+        <p set:html={copy.restauranteText}></p>
+      </div>
+
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.guiasTitle}</h2>
+        <p set:html={copy.guiasText}></p>
+      </div>
+
+
+      
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.taxisTitle}</h2>
+        <p set:html={copy.taxisText}></p>
+      </div>
+
+       <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.articuosTitle}</h2>
+        <p set:html={copy.articuosText}></p>
+      </div>
+
+
+        <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.afinesTitle}</h2>
+        <p set:html={copy.afinesText}></p>
+      </div>
+     
+     
+        <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.fotografiasTitle}</h2>
+        <p set:html={copy.fotografiasText}></p>
+      </div>
+
+              <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.zonasTitle}</h2>
+        <p set:html={copy.zonasText}></p>
+      </div>
+
+
+                  <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.SierraTitle}</h2>
+        <p set:html={copy.SierraText}></p>
+      </div>
+     
+
+                   <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.selvaTitle}</h2>
+        <p set:html={copy.selvaText}></p>
+      </div>
+                       <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.vestimentaTitle}</h2>
+        <p set:html={copy.vestimentaText}></p>
+      </div>
+
+
+
+      <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.articulosUtilesTitle}</h2>
+        <ul>
+          {copy.articulosUtilesText.map((item) => <li>{item}</li>)}
+        </ul> 
+      </div>
+
+
+
+
+                             <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.equipajeTitle}</h2>
+        <p set:html={copy.equipajeText}></p>
+      </div>
+
+
+                                   <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.diferenciaTitle}</h2>
+        <p set:html={copy.diferenciaText}></p>
+      </div>
+
+                                   <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.voltajeTitle}</h2>
+        <p set:html={copy.voltajeText}></p>
+      </div>
+
+                             <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.idiomaTitle}</h2>
+        <p set:html={copy.idiomaText}></p>
+      </div>
+
+                             <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.poblacionTitle}</h2>
+        <p set:html={copy.poblacionText}></p>
+      </div>
+
+
+                                   <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.horarioOficeTitle}</h2>
+        <p set:html={copy.horarioOficeText}></p>
+      </div>
+
+
+
+                                   <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.restauranteCenterTitle}</h2>
+        <p set:html={copy.restauranteCenterText}></p>
+      </div>
+
+                                   <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.cuscoTunupaTitle}</h2>
+        <p set:html={copy.cuscoTunupaText}></p>
+      </div>
+
+                              <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.shopingTitle}</h2>
+        <p set:html={copy.shopingText}></p>
+      </div>
+
+                           <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.mientrasTitle}</h2>
+        <p set:html={copy.mientrasText}></p>
+      </div>
+
+
+
+                                 <div class="info-section" data-reveal="fade-up">
+        <h2>{copy.caminoIncaTitle}</h2>
+        <ul>
+          {copy.caminoIncaText.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+
+
+
+      <!-- Footer de página -->
+      <div class="info-footer" data-reveal="fade-up" data-delay="400">
+        <p>Av. San Luis 2642, San Borja, Lima, Perú | www.FiestaToursPeru.com | www.PeruLuxuryJourneys.com</p>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
