@@ -3,12 +3,14 @@ import type { HomeTranslations } from "@i18n/types";
 
 export const home: HomeTranslations = {
   heroRegionLabel: "Banner principal",
-  heroEyebrow: "CELEBRANDO 50 ANOS DESCOBRINDO O PERU",
-  heroTitle: "VIAGENS EXCEPCIONAIS",
-  heroTitle2: "Experiências",
-  heroTitle3: "Autênticas",
+  heroEyebrow: "Meio século de excelência em incentivos, convenções\n e experiências de viagens inesquecíveis no Peru",
+  heroTitle: "Viagens Excepcionais e Autênticas",
+  // heroTitle2: "Experiências",
+  // heroTitle3: "Autênticas",
+    contactLink: "Falar com um especialista",
+
   heroSubtitle:
-    "Desde 1976, criamos experiências inesquecíveis para quem deseja descobrir o Peru com a confiança de verdadeiros especialistas.",
+    "DMC & Operadora de Turismo Receptivo / 50 Anos Proporcionando Experiências de Viagens Inesquecíveis",
   heroCta: "Planeje sua viagem",
 
   whyEyebrow: "Por que escolher a Fiesta Tours Perú?",

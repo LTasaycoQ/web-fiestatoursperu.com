@@ -8,7 +8,7 @@ export const home: HomeTranslations = {
   // heroTitle2: "Experiencias",
   // heroTitle3: "Auténticas",
   heroSubtitle:
-    "DMC & Incoming Tour Operator / 50 Years Delivering Unforgettable Travel Experiences",
+    "DMC & Tour Operador Receptivo / 50 Años Brindando Experiencias de Viajes Inolvidables",
   heroCta: "Planifique su viaje",
   whyEyebrow: "¿Por qué elegir Fiesta Tours Perú?",
   whyTitle: "50 años haciendo lo imposible, posible",

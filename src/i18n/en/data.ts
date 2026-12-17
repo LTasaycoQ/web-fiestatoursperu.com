@@ -3,12 +3,15 @@ import type { HomeTranslations } from "@i18n/types";
 
 export const home: HomeTranslations = {
   heroRegionLabel: "Main banner",
-  heroEyebrow: "CELEBRATING 50 YEARS DISCOVERING PERU",
-  heroTitle: "EXCEPTIONAL TRIPS",
-  heroTitle2: "Authentic",
-  heroTitle3: "Experiences",
+  heroEyebrow: "Half a century of excellence in incentives, conventions, and \n unforgettable travel experiences in Peru",
+  heroTitle: "Exceptional and Authentic Journeys",
+  // heroTitle2: "Exceptional and Authentic Journeys",
+  // heroTitle3: "Experiences",
+
+  contactLink: "Talk to an expert",
+
   heroSubtitle:
-    "Since 1976, we have designed unforgettable experiences for those who wish to discover Peru with the confidence of true experts.",
+    "DMC & Incoming Tour Operator / 50 Years Delivering Unforgettable Travel Experiences",
   heroCta: "Plan your trip",
   whyEyebrow: "Why choose Fiesta Tours Perú?",
   whyTitle: "50 years making the impossible, possible",
