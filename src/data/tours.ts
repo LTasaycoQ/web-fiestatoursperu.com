@@ -64,13 +64,13 @@ export const toursData: Tour[] = [
     tagKey: "tag_grupos"
   },
   {
-    id: "majestad-inca",
+    id: "ocho-noches-inolvidables",
     title: "Ocho Noches Inolvidables en un Viaje a Través del Tiempo",
     category: "grupos",
     difficultyLevel: 2,
     image: "https://res.cloudinary.com/dlgeap8h0/image/upload/f_png,q_auto/v1771514450/mapi-portada_vvfhnw",
-    link: "/itinerarios/majestad-inca",
-    descriptionKey: "majestad_inca_desc",
+    link: "/itinerarios/ocho-noches-inolvidables",
+    descriptionKey: "ocho_noches_inolvidables_desc",
     tagKey: "tag_grupos"
   },
 

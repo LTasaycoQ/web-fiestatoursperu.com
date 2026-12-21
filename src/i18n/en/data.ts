@@ -530,7 +530,7 @@ export const recorridos: RecorridosTranslations = {
     "peru_jeans_desc": "A relaxed, family-friendly journey through Peru, designed for travelers of all ages.",
     "peru_express_desc": "Experience Peru's essential highlights on a carefully planned short journey.",
     "peru_esencial_desc": "A thoughtfully curated introduction to Peru's most remarkable destinations.",
-    "majestad_inca_desc": "An eight-night journey through time, exploring the legacy of the Inca Empire."
+    "ocho_noches_inolvidables_desc": "An eight-night journey through time, exploring the legacy of the Inca Empire."
   },
   tourTitles: {
     "peru-espectacular": "Spectacular Peru",
@@ -539,7 +539,7 @@ export const recorridos: RecorridosTranslations = {
     "peru-jeans": "Peru in Jeans",
     "peru-express": "Peru Express",
     "peru-esencial": "Essential Peru",
-    "majestad-inca": "Eight Unforgettable Nights Through Time"
+    "ocho-noches-inolvidables": "Eight Unforgettable Nights Through Time"
   },
 
   // ✅ TAG TRANSLATIONS

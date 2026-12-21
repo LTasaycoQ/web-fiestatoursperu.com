@@ -517,8 +517,8 @@ const peruEsencialDays: DiaItinerario[] = [
   },
 ];
 
-// ─── Majestad Inca ─────────────────────────────────────────────────────────
-const majestadInca: DiaItinerario[] = [
+// ─── Ocho Noches Inolvidables ─────────────────────────────────────────────
+const OchoNochesInolvidables: DiaItinerario[] = [
   {
     day: 1,
     title: "Lima – Llegada",
@@ -1045,15 +1045,15 @@ export const itinerariosData: Record<string, Itinerario> = {
       "Servicios no indicados en el itinerario.",
     ],
   },
-  "majestad-inca": {
-    id: "majestad-inca",
-    title: "Majestad Inca",
+  "ocho-noches-inolvidables": {
+    id: "ocho-noches-inolvidables",
+    title: "Ocho Noches Inolvidables",
     duration: "6 días / 5 noches",
     locations: [
       { name: "Lima", icon: "" },
       { name: "Cusco", icon: "" },
     ],
-    days: majestadInca,
+    days: OchoNochesInolvidables,
     priceFrom: 1299,
     bestSeason: "Todo el año",
     included: [
@@ -1100,7 +1100,7 @@ export function getItinerarioByTourId(tourId: string): Itinerario | null {
     "peru-express": "peru-express",
     "peru-esencial": "peru-esencial",
     "peru-jeans": "peru-jeans",
-    "majestad-inca": "majestad-inca",
+    "ocho-noches-inolvidables": "ocho-noches-inolvidables",
   };
 
   const itinerarioId = tourToItinerarioMap[tourId];

@@ -522,7 +522,7 @@ export const recorridos: RecorridosTranslations = {
     "peru_jeans_desc": "Lima, Cusco y Machu Picchu",
     "peru_express_desc": "Lima, Cusco, Valle Sagrado y Machu Picchu",
     "peru_esencial_desc": "Lima, Cusco, Valle Sagrado y Machu Picchu",    
-    "majestad_inca_desc": "Un viaje de 8 Noches por el Sagrado Legado de Machu Pichu y del Imperio de Pachacútec",
+    "ocho_noches_inolvidables_desc": "Un viaje de 8 Noches por el Sagrado Legado de Machu Pichu y del Imperio de Pachacútec",
   },
 
   tagTranslations: {

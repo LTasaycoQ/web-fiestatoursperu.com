@@ -625,7 +625,7 @@ export const recorridos: RecorridosTranslations = {
       "Conheça os principais destaques do Peru em uma viagem curta e cuidadosamente planejada.",
     peru_esencial_desc:
       "Uma introdução especial aos destinos mais marcantes do Peru.",
-    "majestad_inca_desc":
+    "ocho-noches-inolvidables_desc":
       "Oito noites inesquecíveis através do tempo, explorando o legado do Império Inca."
   },
 
@@ -636,7 +636,7 @@ export const recorridos: RecorridosTranslations = {
     "peru-jeans": "Peru de Jeans",
     "peru-express": "Peru Express",
     "peru-esencial": "Peru Essencial",
-    "majestad-inca": "Oito Noites Inesquecíveis Através do Tempo"
+    "ocho-noches-inolvidables": "Oito Noites Inesquecíveis Através do Tempo"
   },
 
   tagTranslations: {
